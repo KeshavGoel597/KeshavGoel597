@@ -11,8 +11,8 @@
 ## 💫 About Me
 
 - 🎓 **Academics:** B.Tech in CSE at IIIT Hyderabad (Dean's List).
-- 💻 **Problem Solving:** Secured AIR 597 (99.97%ile) in JEE Mains | 550+ problems solved across Codeforces & LeetCode.
-- 💼 **Experience:** Upcoming SWE Intern @ **Sprinklr** (Summer 2027) | Ex-SWE Intern @ **Nanocare Health** (Jan-Apr 2026).
+- 💻 **Problem Solving:** Secured AIR 597 (99.97%ile) in JEE Mains | 550+ problems solved across Codeforces & LeetCode | Codeforces rating 1349
+- 💼 **Experience:** Ex-SWE Intern @ **Nanocare Health** (Jan-Apr 2026).
 - ⚙️ **Core Interests:** C++ Compute Optimization, Operating Systems internals, Network Programming, and Quantitative Backtesting.
 - 🚀 **Beyond Code:** Logistics & Operations for DebSoc & Cultural Taskforce | 2x IIIT-H 6km Marathon Runner.
 
